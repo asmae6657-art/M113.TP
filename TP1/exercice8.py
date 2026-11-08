@@ -1,0 +1,7 @@
+x = int(input("Taper x : "))
+y = int(input("Taper y : "))
+print("Somme =", x + y)
+print("Difference =", x - y)
+print("Produit =", x * y)
+print("Quotient =", x / y)
+print("Reste =", x % y)
