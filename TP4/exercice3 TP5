@@ -1,0 +1,17 @@
+phrase = input("Entrez une phrase : ")
+print(phrase.upper())
+print(phrase.lower())
+print(len(phrase))
+mots = phrase.split()
+print(len(mots))
+compteur = 0
+for lettre in phrase.lower():
+    if lettre in "aeiouy":
+        compteur = compteur + 1
+print(compteur)
+print(mots)
+mot_long = mots[0]
+for mot in mots:
+    if len(mot) > len(mot_long):
+        mot_long = mot
+print(mot_long)

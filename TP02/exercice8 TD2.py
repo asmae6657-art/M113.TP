@@ -1,8 +1,11 @@
-Max = int(input("Taper nombre 1 : "))
-
-for i in range(3):
-    N = int(input("Taper nombre suivant : "))
-    if N > Max:
-        Max = N
-
-print("Le plus grand est :", Max)
+max = int(input("Entrer le 1er entier : "))
+x = int(input("Entrer le 2eme entier : "))
+if x>max:
+    max = x
+x = int(input("Entrer le 3eme entier : "))
+if x>max:
+    max = x
+x = int(input("Entrer le 4eme entier : "))
+if x > max:
+    max = x
+print("Le plus grand est :", max)

@@ -1,23 +1,33 @@
-import math
+a = float(input("Entrez la valeur de a : "))
+b = float(input("Entrez la valeur de b : "))
+c = float(input("Entrez la valeur de c : "))
 
-a = float(input("Taper a : "))
-b = float(input("Taper b : "))
-c = float(input("Taper c : "))
-
+# Cas où a = 0 (l'équation devient du premier degré : bx + c = 0)
 if a == 0:
     if b == 0:
-        print("Pas de solution" if c != 0 else "Infinite de solutions")
+        if c == 0:
+            print("L'équation admet une infinité de solutions (tout réel est solution).")
+        else:
+            print("L'équation n'admet aucune solution dans R.")
     else:
-        print("Solution :", -c / b)
+        x = -c / b
+        print("C'est une équation du premier degré. Solution unique : x =", x)
+
+# Cas où a != 0 (équation du second degré)
 else:
-    D = b * b - 4 * a * c
-    print("Discriminant =", D)
-    if D > 0:
-        x1 = (-b - math.sqrt(D)) / (2 * a)
-        x2 = (-b + math.sqrt(D)) / (2 * a)
-        print("Deux solutions :", x1, "et", x2)
-    elif D == 0:
-        x = -b / (2 * a)
-        print("Une solution double :", x)
+    delta = b**2 - 4 * a * c
+    print("Le discriminant delta vaut :", delta)
+
+    if delta > 0:
+        x1 = (-b - delta**0.5) / (2 * a)
+        x2 = (-b + delta**0.5) / (2 * a)
+        print("Deux solutions réelles distinctes :")
+        print("x1 =", x1)
+        print("x2 =", x2)
+        
+    elif delta == 0:
+        x0 = -b / (2 * a)
+        print("Une solution réelle double : x0 =", x0)
+        
     else:
-        print("Pas de solution reelle")
+        print("Le discriminant est négatif : aucune solution réelle dans R.")

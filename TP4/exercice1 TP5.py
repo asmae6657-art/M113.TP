@@ -1,0 +1,11 @@
+identifiant = "  p001-2026  "
+print(identifiant)
+identifiant = identifiant.strip()
+print(identifiant)
+identifiant = identifiant.upper()
+print(identifiant)
+identifiant = identifiant.replace("-", "_")
+print(identifiant)
+print(identifiant.startswith("P001"))
+print("2026" in identifiant)
+print(identifiant)

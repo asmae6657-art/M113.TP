@@ -1,5 +1,4 @@
 J = int(input("Taper un nombre entre 0 et 6 : "))
-
 if J == 0:
     print("Dimanche")
 elif J == 1:
