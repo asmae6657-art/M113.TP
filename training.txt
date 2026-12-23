@@ -1,0 +1,4 @@
+F001,Python,Lahbib,Informatique,30,12,20
+F002,Réseaux,Sara ,Informatique,45,18,25
+F003,Arduino,Youssef ,Robotique,40,10,15
+F004,Communication,Hind  ,Soft Skills,20,25,30
